@@ -1,0 +1,6 @@
+sqlmodel
+pydantic-settings
+fastapi[standart]
+uvicorn
+pymysql
+cryptography
